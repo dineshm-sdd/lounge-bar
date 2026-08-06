@@ -21,7 +21,7 @@ get_header();
 		</header>
 
 		<div class="row">
-			<div class="col-md-8">
+			<div class="col-12 col-lg-10 offset-lg-1">
 				<?php if ( have_posts() ) : ?>
 					<div class="search-results-list">
 						<?php
@@ -55,10 +55,6 @@ get_header();
 						<?php get_search_form(); ?>
 					</div>
 				<?php endif; ?>
-			</div>
-			
-			<div class="col-md-4">
-				<?php get_sidebar(); ?>
 			</div>
 		</div>
 

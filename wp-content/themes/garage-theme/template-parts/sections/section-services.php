@@ -6,8 +6,8 @@
 <section id="services" class="services-section section-padding bg-dark text-light">
 	<div class="container">
 		<div class="section-heading text-center mb-5">
-			<h4 class="section-subtitle">What We Do</h4>
-			<h2 class="section-title">Our Premium Services</h2>
+			<h4 class="section-subtitle">Exclusive Experiences</h4>
+			<h2 class="section-title">Lounge Packages</h2>
 		</div>
 
 		<div class="row row-cols-1 row-cols-md-3 g-4 align-items-stretch justify-content-center">
@@ -30,15 +30,15 @@
 					$build_time = function_exists('get_field') ? get_field('service_build_time') : '';
 					$features = function_exists('get_field') ? get_field('service_features') : array();
 					$is_featured = function_exists('get_field') ? get_field('service_is_featured') : false;
-					$featured_label = function_exists('get_field') ? get_field('service_featured_label') : 'MOST BOOKED';
-					$btn_text = function_exists('get_field') ? get_field('service_btn_text') : 'Learn More';
+					$featured_label = function_exists('get_field') ? get_field('service_featured_label') : 'MOST POPULAR';
+					$btn_text = function_exists('get_field') ? get_field('service_btn_text') : 'Reserve Package';
 					$btn_url = function_exists('get_field') ? get_field('service_btn_url') : '';
 
 					// Fallbacks
 					if (!$btn_url)
 						$btn_url = get_permalink();
 					if (!$btn_text)
-						$btn_text = 'Learn More';
+						$btn_text = 'Reserve Package';
 					?>
 					<div class="col text-dark">
 						<div
@@ -90,7 +90,7 @@
 				endwhile;
 				wp_reset_postdata();
 			else:
-				echo '<p class="text-center col-12">No services found.</p>';
+				echo '<p class="text-center col-12">No packages available.</p>';
 			endif;
 			?>
 		</div>

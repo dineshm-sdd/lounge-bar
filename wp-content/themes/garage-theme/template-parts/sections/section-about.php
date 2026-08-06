@@ -3,12 +3,12 @@
  * About Section Template Part
  */
 $about_image = function_exists('get_field') ? get_field('about_image') : GARAGE_THEME_URI . '/assets/images/about.jpg';
-$exp_years = function_exists('get_field') ? get_field('about_exp_years') : 15;
-$subtitle = function_exists('get_field') ? get_field('about_subtitle') : 'About Us';
-$title = function_exists('get_field') ? get_field('about_title') : 'We didn\'t build this space to sell it. We built it because we wanted somewhere to actually be.';
-$desc = function_exists('get_field') ? get_field('about_description') : 'After Hours started in one garage — ours. What used to hold a car and a season\'s worth of storage bins is now a fireplace lounge with a backlit bar wall, a marble-topped media wall, and enough seating for a full night of company. Every photo you see on this site is that same room. We started building it for ourselves. Then people started asking who did it. Now we design and build the same kind of space for homeowners who want their garage to earn its square footage — as a lounge, a media room, a bar, or all three at once. We handle the accent walls, the electrical for fireplaces and lighting, the custom bar shelving, and the styling that makes a finished space actually feel finished — down to the glassware. What we don\'t do is hand you a generic shelving catalog and call it a transformation.';
-$btn_text = function_exists('get_field') ? get_field('about_btn_text') : 'Read More';
-$btn_url = function_exists('get_field') ? get_field('about_btn_url') : '#';
+$exp_years = function_exists('get_field') ? get_field('about_exp_years') : 12;
+$subtitle = function_exists('get_field') ? get_field('about_subtitle') : 'Our Story';
+$title = function_exists('get_field') ? get_field('about_title') : 'Crafted with passion, served with elegance.';
+$desc = function_exists('get_field') ? get_field('about_description') : 'The Velvet Pour was founded on a simple principle: to curate an unmatched lounge experience for cocktail enthusiasts and spirit connoisseurs alike. From bespoke house-made infusions and hand-carved ice to rare single malts and small-batch wines, every detail is designed for memorable evenings. Relax in our plush leather seating, enjoy live jazz sessions, and let our master mixologists take you on a sensory journey.';
+$btn_text = function_exists('get_field') ? get_field('about_btn_text') : 'Reserve A Table';
+$btn_url = function_exists('get_field') ? get_field('about_btn_url') : '#contact';
 ?>
 <section id="about" class="about-section section-padding bg-smoke">
 	<div class="container">
@@ -16,11 +16,11 @@ $btn_url = function_exists('get_field') ? get_field('about_btn_url') : '#';
 			<div class="about-image">
 				<?php if ($about_image): ?>
 					<img src="<?php echo esc_url($about_image); ?>"
-						alt="<?php esc_attr_e('About Mirage Garage', 'garage-theme'); ?>" />
+						alt="<?php esc_attr_e('About The Velvet Pour', 'garage-theme'); ?>" />
 				<?php endif; ?>
 				<div class="experience-badge">
 					<span class="years"><?php echo esc_html($exp_years); ?>+</span>
-					<span class="text">Years of Experience</span>
+					<span class="text">Years of Mixology</span>
 				</div>
 			</div>
 			<div class="about-content">
@@ -36,13 +36,13 @@ $btn_url = function_exists('get_field') ? get_field('about_btn_url') : '#';
 					if (function_exists('have_rows') && have_rows('about_features')):
 						while (have_rows('about_features')):
 							the_row();
-							echo '<li><i class="fas fa-check-circle"></i> ' . esc_html(get_sub_field('feature_text')) . '</li>';
+							echo '<li><i class="fas fa-glass-martini-alt"></i> ' . esc_html(get_sub_field('feature_text')) . '</li>';
 						endwhile;
 					else:
 						// Fallback if ACF is not setup
-						echo '<li><i class="fas fa-check-circle"></i> Certified Mechanics</li>';
-						echo '<li><i class="fas fa-check-circle"></i> Fast & Reliable Service</li>';
-						echo '<li><i class="fas fa-check-circle"></i> Transparent Pricing</li>';
+						echo '<li><i class="fas fa-glass-martini-alt"></i> Award-Winning Mixologists</li>';
+						echo '<li><i class="fas fa-wine-bottle"></i> Rare & Small-Batch Spirits</li>';
+						echo '<li><i class="fas fa-music"></i> Live Acoustic & Jazz Nights</li>';
 					endif;
 					?>
 				</ul>

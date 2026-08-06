@@ -6,8 +6,8 @@
 <section id="testimonials" class="testimonials-section section-padding bg-dark text-light">
 	<div class="container">
 		<div class="section-heading text-center">
-			<h4 class="section-subtitle">Feedback</h4>
-			<h2 class="section-title">What Clients Say</h2>
+			<h4 class="section-subtitle">Guest Experience</h4>
+			<h2 class="section-title">What Our Guests Say</h2>
 		</div>
 
 		<div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
@@ -54,7 +54,7 @@
 				endwhile;
 				wp_reset_postdata();
 			else:
-				echo '<p class="text-center">No testimonials found.</p>';
+				echo '<p class="text-center">No reviews found.</p>';
 			endif;
 			?>
 			</div>

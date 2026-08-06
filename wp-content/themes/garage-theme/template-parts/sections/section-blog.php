@@ -6,8 +6,8 @@
 <section id="blog" class="blog-section section-padding bg-dark text-light">
 	<div class="container">
 		<div class="section-heading text-center">
-			<h4 class="section-subtitle">Latest News</h4>
-			<h2 class="section-title">From Our Blog</h2>
+			<h4 class="section-subtitle">Articles & Recaps</h4>
+			<h2 class="section-title">Bar Stories & Cocktail Guides</h2>
 		</div>
 
 		<div class="blog-grid row">
@@ -46,7 +46,7 @@
 								</div>
 								<h3 class="blog-title"><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h3>
 								<p class="blog-excerpt"><?php echo wp_trim_words(get_the_excerpt(), 15); ?></p>
-								<a href="<?php the_permalink(); ?>" class="btn-readmore">Read More <i
+								<a href="<?php the_permalink(); ?>" class="btn-readmore">Read Story <i
 										class="fas fa-arrow-right"></i></a>
 							</div>
 						</article>
@@ -55,7 +55,7 @@
 				endwhile;
 				wp_reset_postdata();
 			else:
-				echo '<p class="text-center">No posts found.</p>';
+				echo '<p class="text-center w-100">No stories found.</p>';
 			endif;
 			?>
 		</div>

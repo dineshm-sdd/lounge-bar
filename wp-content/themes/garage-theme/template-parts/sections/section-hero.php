@@ -4,11 +4,11 @@
  */
 // Use ACF if available, fallback to customizer/defaults
 $bg_image = function_exists('get_field') ? get_field( 'hero_bg_image' ) : get_theme_mod( 'hero_bg_image' );
-$heading = function_exists('get_field') ? get_field( 'hero_heading' ) : get_theme_mod( 'hero_heading', 'Welcome to Mirage Garage' );
-$subheading = function_exists('get_field') ? get_field( 'hero_subheading' ) : get_theme_mod( 'hero_subheading', 'Expert Vehicle Maintenance & Repair' );
-$desc = function_exists('get_field') ? get_field( 'hero_description' ) : get_theme_mod( 'hero_description', 'We provide top-notch mechanical services for all brands.' );
-$btn_text = function_exists('get_field') ? get_field( 'hero_btn_text' ) : get_theme_mod( 'hero_btn_primary_text', 'Our Services' );
-$btn_url = function_exists('get_field') ? get_field( 'hero_btn_url' ) : get_theme_mod( 'hero_btn_primary_url', '#services' );
+$heading = function_exists('get_field') ? get_field( 'hero_heading' ) : get_theme_mod( 'hero_heading', 'Welcome to The Velvet Pour' );
+$subheading = function_exists('get_field') ? get_field( 'hero_subheading' ) : get_theme_mod( 'hero_subheading', 'Craft Cocktails & Fine Spirits' );
+$desc = function_exists('get_field') ? get_field( 'hero_description' ) : get_theme_mod( 'hero_description', 'Step into an atmosphere of warmth, artisanal libations, and world-class hospitality. Where every pour tells a story.' );
+$btn_text = function_exists('get_field') ? get_field( 'hero_btn_text' ) : get_theme_mod( 'hero_btn_primary_text', 'Explore The Menu' );
+$btn_url = function_exists('get_field') ? get_field( 'hero_btn_url' ) : get_theme_mod( 'hero_btn_primary_url', '#cocktails' );
 
 $bg_style = $bg_image ? 'background-image: url(' . esc_url($bg_image) . ');' : '';
 ?>

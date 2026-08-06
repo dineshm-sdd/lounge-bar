@@ -6,7 +6,7 @@ Built following WordPress Coding Standards without the use of any page builders 
 ## Features
 
 - **100% Custom Built**: No starter themes, no heavy page builders.
-- **Dynamic Content**: Uses Custom Post Types for Services, Vehicles, Team, Testimonials, and Gallery.
+- **Dynamic Content**: Uses Custom Post Types for Services, Cocktails, Team, Testimonials, and Gallery.
 - **Theme Customizer Integration**: Change colors, typography, hero content, contact info, and social links natively through Appearance > Customize.
 - **Custom Meta Boxes**: Native WP meta boxes for custom fields (no ACF dependency).
 - **Fully Responsive**: Mobile-first grid and clean CSS.
@@ -36,7 +36,7 @@ Go to **Settings > Permalinks** and ensure "Post name" is selected. Click Save C
 ### 3. Add Content to Custom Post Types
 Navigate through the new sidebar menus in WP Admin:
 - **Services**: Add your garage services. Set a featured image, an icon class (e.g., `fas fa-wrench`), and a short description.
-- **Vehicles**: Add vehicles for sale. Fill in the custom meta boxes for Brand, Model, Year, Price, Engine, etc.
+- **Cocktails**: Add cocktails for sale. Fill in the custom meta boxes for Brand, Model, Year, Price, Engine, etc.
 - **Gallery**: Upload project images. Assign them to Gallery Categories.
 - **Team**: Add mechanics. Fill in their position and social links.
 - **Testimonials**: Add customer reviews and a rating out of 5.

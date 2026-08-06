@@ -3,11 +3,11 @@
  * Team Section Template Part
  */
 ?>
-<section id="team" class="team-section section-padding text-light">
+<section id="team" class="team-section section-padding text-light bg-dark">
 	<div class="container">
 		<div class="section-heading text-center">
-			<h4 class="section-subtitle">Our Experts</h4>
-			<h2 class="section-title">Meet The Team</h2>
+			<h4 class="section-subtitle">Behind The Bar</h4>
+			<h2 class="section-title">Our Master Mixologists</h2>
 		</div>
 
 		<div class="team-grid">
@@ -55,7 +55,7 @@
 				endwhile;
 				wp_reset_postdata();
 			else:
-				echo '<p>No team members found.</p>';
+				echo '<p class="text-center w-100">No mixologists listed.</p>';
 			endif;
 			?>
 		</div>

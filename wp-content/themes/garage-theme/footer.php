@@ -67,12 +67,12 @@
 						<?php if ( is_active_sidebar( 'footer-4' ) ) : ?>
 							<?php dynamic_sidebar( 'footer-4' ); ?>
 						<?php else: ?>
-							<h3 class="footer-widget-title"><?php esc_html_e( 'Business Hours', 'garage-theme' ); ?></h3>
+							<h3 class="footer-widget-title"><?php esc_html_e( 'Opening Hours', 'garage-theme' ); ?></h3>
 							<p><?php echo nl2br(esc_html(get_theme_mod('contact_hours'))); ?></p>
 						<?php endif; ?>
 					</div>
 
-				</div>
+					</div>
 			</div>
 		</div>
 

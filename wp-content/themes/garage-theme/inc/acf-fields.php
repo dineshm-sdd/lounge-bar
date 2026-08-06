@@ -6,11 +6,11 @@
  * if the Advanced Custom Fields plugin (free or Pro) is active.
  */
 
-if ( function_exists( 'acf_add_local_field_group' ) ) {
+if (function_exists('acf_add_local_field_group')) {
     // ------------------------------------------------------------
     // Hero Section fields (used on Front Page)
     // ------------------------------------------------------------
-    acf_add_local_field_group( array(
+    acf_add_local_field_group(array(
         'key' => 'group_hero_section',
         'title' => 'Hero Section',
         'fields' => array(
@@ -27,21 +27,21 @@ if ( function_exists( 'acf_add_local_field_group' ) ) {
                 'label' => 'Heading',
                 'name' => 'hero_heading',
                 'type' => 'text',
-                'default_value' => 'Welcome to Mirage Garage',
+                'default_value' => 'Welcome to The Lounge Bar',
             ),
             array(
                 'key' => 'field_hero_subheading',
                 'label' => 'Sub‑heading',
                 'name' => 'hero_subheading',
                 'type' => 'text',
-                'default_value' => 'Expert Vehicle Maintenance & Repair',
+                'default_value' => 'Expert Mixology & Premium Cocktails',
             ),
             array(
                 'key' => 'field_hero_description',
                 'label' => 'Description',
                 'name' => 'hero_description',
                 'type' => 'textarea',
-                'default_value' => 'We provide top‑notch mechanical services for all brands.',
+                'default_value' => 'We provide top-notch handcrafted cocktails and a great atmosphere for all occasions.',
             ),
             array(
                 'key' => 'field_hero_btn_text',
@@ -70,12 +70,12 @@ if ( function_exists( 'acf_add_local_field_group' ) ) {
         'position' => 'normal',
         'style' => 'default',
         'active' => true,
-    ) );
+    ));
 
     // ------------------------------------------------------------
     // About Section fields (used on Front Page)
     // ------------------------------------------------------------
-    acf_add_local_field_group( array(
+    acf_add_local_field_group(array(
         'key' => 'group_about_section',
         'title' => 'About Section',
         'fields' => array(
@@ -107,14 +107,14 @@ if ( function_exists( 'acf_add_local_field_group' ) ) {
                 'label' => 'Title',
                 'name' => 'about_title',
                 'type' => 'text',
-                'default_value' => 'Your Trusted Garage Professionals',
+                'default_value' => 'Your Trusted Mixology Professionals',
             ),
             array(
                 'key' => 'field_about_description',
                 'label' => 'Description',
                 'name' => 'about_description',
                 'type' => 'wysiwyg',
-                'default_value' => 'At Mirage Garage, we have been providing top‑tier automotive repair and maintenance services for over 15 years.',
+                'default_value' => 'At our lounge bar, we have been providing top-tier cocktails and exceptional service for over 15 years.',
                 'toolbar' => 'basic',
                 'media_upload' => 0,
             ),
@@ -159,188 +159,188 @@ if ( function_exists( 'acf_add_local_field_group' ) ) {
             ),
         ),
         'active' => true,
-    ) );
+    ));
 
     // ------------------------------------------------------------
     // Services CPT fields (pricing-card design) — tabbed layout
     // ------------------------------------------------------------
-    acf_add_local_field_group( array(
-        'key'      => 'group_service_cpt',
-        'title'    => 'Service Details',
+    acf_add_local_field_group(array(
+        'key' => 'group_service_cpt',
+        'title' => 'Service Details',
         'position' => 'normal',
-        'style'    => 'default',
-        'fields'   => array(
+        'style' => 'default',
+        'fields' => array(
 
             // ── TAB 1: Pricing ──────────────────────────────────
             array(
-                'key'   => 'field_service_tab_pricing',
+                'key' => 'field_service_tab_pricing',
                 'label' => 'Pricing',
-                'name'  => '',
-                'type'  => 'tab',
+                'name' => '',
+                'type' => 'tab',
                 'placement' => 'top',
             ),
             array(
-                'key'          => 'field_service_tier_label',
-                'label'        => 'Tier Label',
-                'name'         => 'service_tier_label',
-                'type'         => 'text',
-                'placeholder'  => 'e.g. 01 / ESSENTIALS',
+                'key' => 'field_service_tier_label',
+                'label' => 'Tier Label',
+                'name' => 'service_tier_label',
+                'type' => 'text',
+                'placeholder' => 'e.g. 01 / ESSENTIALS',
                 'instructions' => 'Short label displayed above the service title (e.g. "01 / ESSENTIALS").',
-                'wrapper'      => array( 'width' => '50' ),
+                'wrapper' => array('width' => '50'),
             ),
             array(
-                'key'         => 'field_service_price_range',
-                'label'       => 'Price Range',
-                'name'        => 'service_price_range',
-                'type'        => 'text',
+                'key' => 'field_service_price_range',
+                'label' => 'Price Range',
+                'name' => 'service_price_range',
+                'type' => 'text',
                 'placeholder' => 'e.g. $8,000 – $14,000',
-                'instructions'=> 'Full price range shown in large text on the card.',
-                'wrapper'     => array( 'width' => '50' ),
+                'instructions' => 'Full price range shown in large text on the card.',
+                'wrapper' => array('width' => '50'),
             ),
             array(
-                'key'         => 'field_service_build_time',
-                'label'       => 'Build / Turnaround Time',
-                'name'        => 'service_build_time',
-                'type'        => 'text',
+                'key' => 'field_service_build_time',
+                'label' => 'Build / Turnaround Time',
+                'name' => 'service_build_time',
+                'type' => 'text',
                 'placeholder' => 'e.g. 1–2 WEEK BUILD',
-                'instructions'=> 'Displayed beneath the price range in small caps.',
-                'wrapper'     => array( 'width' => '50' ),
+                'instructions' => 'Displayed beneath the price range in small caps.',
+                'wrapper' => array('width' => '50'),
             ),
 
             // ── TAB 2: Features ─────────────────────────────────
             array(
-                'key'       => 'field_service_tab_features',
-                'label'     => 'Features',
-                'name'      => '',
-                'type'      => 'tab',
+                'key' => 'field_service_tab_features',
+                'label' => 'Features',
+                'name' => '',
+                'type' => 'tab',
                 'placement' => 'top',
             ),
             array(
-                'key'          => 'field_service_features',
-                'label'        => 'Features List',
-                'name'         => 'service_features',
-                'type'         => 'repeater',
-                'layout'       => 'table',
+                'key' => 'field_service_features',
+                'label' => 'Features List',
+                'name' => 'service_features',
+                'type' => 'repeater',
+                'layout' => 'table',
                 'button_label' => '+ Add Feature',
                 'instructions' => 'Each row = one bullet point on the card. Enable "Highlight" to render the item in gold.',
-                'sub_fields'   => array(
+                'sub_fields' => array(
                     array(
-                        'key'         => 'field_service_feature_text',
-                        'label'       => 'Feature',
-                        'name'        => 'feature_text',
-                        'type'        => 'text',
-                        'placeholder' => 'e.g. Paint & wall treatment',
-                        'wrapper'     => array( 'width' => '80' ),
+                        'key' => 'field_service_feature_text',
+                        'label' => 'Feature',
+                        'name' => 'feature_text',
+                        'type' => 'text',
+                        'placeholder' => 'e.g. Premium Spirits',
+                        'wrapper' => array('width' => '80'),
                     ),
                     array(
-                        'key'           => 'field_service_feature_highlight',
-                        'label'         => 'Highlight (gold)',
-                        'name'          => 'feature_highlight',
-                        'type'          => 'true_false',
+                        'key' => 'field_service_feature_highlight',
+                        'label' => 'Highlight (gold)',
+                        'name' => 'feature_highlight',
+                        'type' => 'true_false',
                         'default_value' => 0,
-                        'ui'            => 1,
-                        'wrapper'       => array( 'width' => '20' ),
+                        'ui' => 1,
+                        'wrapper' => array('width' => '20'),
                     ),
                 ),
             ),
 
             // ── TAB 3: Card Settings ────────────────────────────
             array(
-                'key'       => 'field_service_tab_card',
-                'label'     => 'Card Settings',
-                'name'      => '',
-                'type'      => 'tab',
+                'key' => 'field_service_tab_card',
+                'label' => 'Card Settings',
+                'name' => '',
+                'type' => 'tab',
                 'placement' => 'top',
             ),
             array(
-                'key'           => 'field_service_is_featured',
-                'label'         => 'Featured Card (dark style)',
-                'name'          => 'service_is_featured',
-                'type'          => 'true_false',
+                'key' => 'field_service_is_featured',
+                'label' => 'Featured Card (dark style)',
+                'name' => 'service_is_featured',
+                'type' => 'true_false',
                 'default_value' => 0,
-                'ui'            => 1,
-                'instructions'  => 'Enable to apply the dark background "most popular" card style.',
-                'wrapper'       => array( 'width' => '50' ),
+                'ui' => 1,
+                'instructions' => 'Enable to apply the dark background "most popular" card style.',
+                'wrapper' => array('width' => '50'),
             ),
             array(
-                'key'           => 'field_service_featured_label',
-                'label'         => 'Badge Label',
-                'name'          => 'service_featured_label',
-                'type'          => 'text',
+                'key' => 'field_service_featured_label',
+                'label' => 'Badge Label',
+                'name' => 'service_featured_label',
+                'type' => 'text',
                 'default_value' => 'MOST BOOKED',
-                'placeholder'   => 'e.g. MOST BOOKED',
-                'instructions'  => 'Text shown in the top-right badge. Only visible on the card when "Featured Card" is enabled above.',
-                'wrapper'       => array( 'width' => '50' ),
+                'placeholder' => 'e.g. MOST BOOKED',
+                'instructions' => 'Text shown in the top-right badge. Only visible on the card when "Featured Card" is enabled above.',
+                'wrapper' => array('width' => '50'),
             ),
             array(
-                'key'          => 'field_service_btn_text',
-                'label'        => 'Button Text',
-                'name'         => 'service_btn_text',
-                'type'         => 'text',
-                'default_value'=> 'Learn More',
-                'placeholder'  => 'e.g. START HERE',
-                'wrapper'      => array( 'width' => '50' ),
+                'key' => 'field_service_btn_text',
+                'label' => 'Button Text',
+                'name' => 'service_btn_text',
+                'type' => 'text',
+                'default_value' => 'Learn More',
+                'placeholder' => 'e.g. START HERE',
+                'wrapper' => array('width' => '50'),
             ),
             array(
-                'key'         => 'field_service_btn_url',
-                'label'       => 'Button URL',
-                'name'        => 'service_btn_url',
-                'type'        => 'url',
+                'key' => 'field_service_btn_url',
+                'label' => 'Button URL',
+                'name' => 'service_btn_url',
+                'type' => 'url',
                 'placeholder' => 'Leave blank to use the post permalink',
-                'wrapper'     => array( 'width' => '50' ),
+                'wrapper' => array('width' => '50'),
             ),
             array(
-                'key'           => 'field_service_icon',
-                'label'         => 'Icon Class (Font Awesome)',
-                'name'          => 'service_icon',
-                'type'          => 'text',
-                'default_value' => 'fas fa-cogs',
-                'placeholder'   => 'e.g., fas fa-wrench',
-                'instructions'  => 'Legacy field — kept for backwards compatibility.',
-                'wrapper'       => array( 'width' => '50' ),
+                'key' => 'field_service_icon',
+                'label' => 'Icon Class (Font Awesome)',
+                'name' => 'service_icon',
+                'type' => 'text',
+                'default_value' => 'fas fa-glass-martini-alt',
+                'placeholder' => 'e.g., fas fa-glass-martini',
+                'instructions' => 'Legacy field — kept for backwards compatibility.',
+                'wrapper' => array('width' => '50'),
             ),
         ),
         'location' => array(
             array(
                 array(
-                    'param'    => 'post_type',
+                    'param' => 'post_type',
                     'operator' => '==',
-                    'value'    => 'services',
+                    'value' => 'services',
                 ),
             ),
         ),
         'active' => true,
-    ) );
+    ));
 
     // ------------------------------------------------------------
-    // Vehicles CPT fields (image gallery & specs)
+    // Cocktails CPT fields (image gallery & specs)
     // ------------------------------------------------------------
-    acf_add_local_field_group( array(
-        'key' => 'group_vehicle_cpt',
-        'title' => 'Vehicle Details',
+    acf_add_local_field_group(array(
+        'key' => 'group_cocktail_cpt',
+        'title' => 'Cocktail Details',
         'fields' => array(
             array(
-                'key' => 'field_vehicle_gallery',
+                'key' => 'field_cocktail_gallery',
                 'label' => 'Gallery Images',
-                'name' => 'vehicle_gallery',
+                'name' => 'cocktail_gallery',
                 'type' => 'gallery',
                 'return_format' => 'url',
                 'preview_size' => 'medium',
             ),
             array(
-                'key' => 'field_vehicle_specs',
+                'key' => 'field_cocktail_specs',
                 'label' => 'Specifications (Repeater)',
-                'name' => 'vehicle_specs',
+                'name' => 'cocktail_specs',
                 'type' => 'repeater',
                 'sub_fields' => array(
                     array(
-                        'key' => 'field_vehicle_spec_label',
+                        'key' => 'field_cocktail_spec_label',
                         'label' => 'Label',
                         'name' => 'spec_label',
                         'type' => 'text',
                     ),
                     array(
-                        'key' => 'field_vehicle_spec_value',
+                        'key' => 'field_cocktail_spec_value',
                         'label' => 'Value',
                         'name' => 'spec_value',
                         'type' => 'text',
@@ -355,17 +355,17 @@ if ( function_exists( 'acf_add_local_field_group' ) ) {
                 array(
                     'param' => 'post_type',
                     'operator' => '==',
-                    'value' => 'vehicles',
+                    'value' => 'cocktails',
                 ),
             ),
         ),
         'active' => true,
-    ) );
+    ));
 
     // ------------------------------------------------------------
     // Team CPT fields (role & photo)
     // ------------------------------------------------------------
-    acf_add_local_field_group( array(
+    acf_add_local_field_group(array(
         'key' => 'group_team_cpt',
         'title' => 'Team Member Details',
         'fields' => array(
@@ -394,12 +394,12 @@ if ( function_exists( 'acf_add_local_field_group' ) ) {
             ),
         ),
         'active' => true,
-    ) );
+    ));
 
     // ------------------------------------------------------------
     // Testimonials CPT fields (author & rating)
     // ------------------------------------------------------------
-    acf_add_local_field_group( array(
+    acf_add_local_field_group(array(
         'key' => 'group_testimonial_cpt',
         'title' => 'Testimonial Details',
         'fields' => array(
@@ -430,6 +430,6 @@ if ( function_exists( 'acf_add_local_field_group' ) ) {
             ),
         ),
         'active' => true,
-    ) );
+    ));
 }
 ?>

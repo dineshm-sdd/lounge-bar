@@ -12,28 +12,28 @@ get_header();
 
 	<?php
 	// 1. Hero Section
-	get_template_part( 'template-parts/sections/section', 'hero' );
+	get_template_part('template-parts/sections/section', 'hero');
 
 	// 2. About Section
-	get_template_part( 'template-parts/sections/section', 'about' );
+	get_template_part('template-parts/sections/section', 'about');
 
 	// 3. Services Section
-	get_template_part( 'template-parts/sections/section', 'services' );
+	get_template_part('template-parts/sections/section', 'services');
 
-	// 4. Vehicles Section
-	get_template_part( 'template-parts/sections/section', 'vehicles' );
+	// 4. cocktails Section
+	get_template_part('template-parts/sections/section', 'cocktails');
 
 	// 5. Gallery Section
-	get_template_part( 'template-parts/sections/section', 'gallery' );
+	get_template_part('template-parts/sections/section', 'gallery');
 
 	// 6. Team Section
-	get_template_part( 'template-parts/sections/section', 'team' );
+	get_template_part('template-parts/sections/section', 'team');
 
 	// 7. Testimonials Section
-	get_template_part( 'template-parts/sections/section', 'testimonials' );
+	get_template_part('template-parts/sections/section', 'testimonials');
 
 	// 8. Blog Section
-	get_template_part( 'template-parts/sections/section', 'blog' );
+	get_template_part('template-parts/sections/section', 'blog');
 	?>
 
 </main><!-- #main -->

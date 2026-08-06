@@ -24,7 +24,7 @@ get_header();
 		</div>
 
 		<div class="row">
-			<div class="col-md-8">
+			<div class="col-12 col-lg-10 offset-lg-1">
 				<?php
 				if ( have_posts() ) :
 					while ( have_posts() ) :
@@ -65,10 +65,6 @@ get_header();
 					echo '<p>No posts found.</p>';
 				endif;
 				?>
-			</div>
-			
-			<div class="col-md-4">
-				<?php get_sidebar(); ?>
 			</div>
 		</div>
 

@@ -41,8 +41,8 @@
 		}
 	});
 
-	// Smooth scrolling for anchor links
-	$('a[href^="#"]').on('click', function(event) {
+	// Smooth scrolling for anchor links (exclude Bootstrap modal triggers)
+	$('a[href^="#"]').not('[data-bs-toggle]').on('click', function(event) {
 		var target = $(this.getAttribute('href'));
 		if (target.length) {
 			event.preventDefault();
@@ -67,6 +67,19 @@
 		} else {
 			$('.gallery-item').hide();
 			$(filterValue).show(300);
+		}
+	});
+	// Initialize GLightbox — use DOMContentLoaded to avoid timing issues
+	document.addEventListener('DOMContentLoaded', function() {
+		if (typeof GLightbox !== 'undefined') {
+			const lightbox = GLightbox({
+				selector: '.glightbox',
+				touchNavigation: true,
+				loop: true,
+				autoplayVideos: true,
+				openEffect: 'zoom',
+				closeEffect: 'fade',
+			});
 		}
 	});
 
