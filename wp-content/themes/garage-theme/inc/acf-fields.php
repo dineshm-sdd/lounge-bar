@@ -216,11 +216,11 @@ if (function_exists('acf_add_local_field_group')) {
                 'placement' => 'top',
             ),
             array(
-                'key' => 'field_service_features',
+                'key' => 'field_service_features' . uniqid(),
                 'label' => 'Features List',
                 'name' => 'service_features',
                 'type' => 'repeater',
-                'layout' => 'table',
+                'layout' => 'row',
                 'button_label' => '+ Add Feature',
                 'instructions' => 'Each row = one bullet point on the card. Enable "Highlight" to render the item in gold.',
                 'sub_fields' => array(
