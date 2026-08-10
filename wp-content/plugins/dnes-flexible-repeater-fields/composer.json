@@ -1,0 +1,22 @@
+{
+    "name": "dineshm/dnes-flexible-repeater-fields",
+    "description": "A powerful, lightweight, and modular alternative to ACF Pro for creating repeater fields and custom field groups.",
+    "type": "wordpress-plugin",
+    "authors": [
+        {
+            "name": "Dinesh Mamgain"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Dfr\\": "includes/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}

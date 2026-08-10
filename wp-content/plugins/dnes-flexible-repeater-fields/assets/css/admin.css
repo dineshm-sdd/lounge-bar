@@ -1,0 +1,256 @@
+/* ============================================================
+   DNes Flexible Repeater Fields – Field Group Builder Styles
+   Matches FieldGroupBuilder.php markup:
+     #dfr-wrap > #dfr-field-list > .dfr-row > (.dfr-row-header + .dfr-row-settings)
+   ============================================================ */
+
+/* ── Wrapper ───────────────────────────────────────────────── */
+#dfr-wrap {
+	margin: -6px -12px -12px;
+}
+
+/* ── Column Header ─────────────────────────────────────────── */
+.dfr-header {
+	display: flex;
+	align-items: center;
+	background: #f0f0f1;
+	border-bottom: 1px solid #c3c4c7;
+	padding: 0;
+}
+.dfr-th {
+	padding: 10px 12px;
+	font-weight: 600;
+	color: #1d2327;
+	font-size: 13px;
+}
+.dfr-th-order   { width: 60px;  text-align: center; flex-shrink: 0; }
+.dfr-th-label   { flex: 2; }
+.dfr-th-name    { flex: 2; }
+.dfr-th-type    { flex: 1; }
+.dfr-th-actions { width: 40px; flex-shrink: 0; }
+
+/* ── Field List ────────────────────────────────────────────── */
+#dfr-field-list {
+	position: relative;
+}
+
+/* ── Field Row (outer wrapper for header + settings) ───────── */
+.dfr-row {
+	border-bottom: 1px solid #f0f0f1;
+	background: #fff;
+}
+.dfr-row:last-child {
+	border-bottom: none;
+}
+
+/* ── Row Header (the always-visible summary line) ──────────── */
+.dfr-row-header {
+	display: flex;
+	align-items: center;
+	min-height: 48px;
+	cursor: default;
+	transition: background 0.15s;
+}
+.dfr-row:hover .dfr-row-header,
+.dfr-row.dfr-is-open .dfr-row-header {
+	background: #f6f7f7;
+}
+.dfr-row.dfr-is-open .dfr-row-header {
+	background: #2271b1;
+}
+
+/* ── Cells inside the row header ───────────────────────────── */
+.dfr-td {
+	padding: 10px 12px;
+}
+.dfr-td-order {
+	width: 60px;
+	flex-shrink: 0;
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 2px;
+}
+.dfr-td-label  { flex: 2; }
+.dfr-td-name   { flex: 2; font-size: 12px; color: #646970; }
+.dfr-td-type   { flex: 1; font-size: 12px; color: #646970; }
+.dfr-td-actions {
+	width: 40px;
+	flex-shrink: 0;
+	text-align: center;
+}
+
+/* ── Drag handle ───────────────────────────────────────────── */
+.dfr-handle {
+	cursor: move;
+	color: #a7aaad;
+	font-size: 18px !important;
+	transition: color 0.15s;
+}
+.dfr-row:hover .dfr-handle { color: #2271b1; }
+.dfr-row.dfr-is-open .dfr-handle { color: rgba(255,255,255,0.7); }
+
+/* ── Row number ────────────────────────────────────────────── */
+.dfr-num {
+	font-size: 11px;
+	color: #a7aaad;
+	line-height: 1;
+}
+.dfr-row.dfr-is-open .dfr-num { color: rgba(255,255,255,0.6); }
+
+/* ── Label display ─────────────────────────────────────────── */
+.dfr-lbl-display {
+	display: block;
+	font-size: 13px;
+	font-weight: 600;
+	color: #1d2327;
+	margin-bottom: 2px;
+}
+.dfr-lbl-display em { color: #a7aaad; font-style: italic; font-weight: 400; }
+.dfr-row.dfr-is-open .dfr-lbl-display,
+.dfr-row.dfr-is-open .dfr-lbl-display em { color: #fff; }
+
+/* ── Row actions (Edit | Delete) ───────────────────────────── */
+.dfr-row-actions {
+	font-size: 12px;
+	margin-top: 2px;
+	opacity: 0;
+	transition: opacity 0.15s;
+}
+.dfr-row:hover .dfr-row-actions,
+.dfr-row.dfr-is-open .dfr-row-actions {
+	opacity: 1;
+}
+.dfr-row-actions a {
+	color: #2271b1;
+	text-decoration: none;
+}
+.dfr-row.dfr-is-open .dfr-row-actions a { color: rgba(255,255,255,0.9); }
+.dfr-row-actions a.dfr-danger { color: #d63638; }
+.dfr-row.dfr-is-open .dfr-row-actions a.dfr-danger { color: #ffb3b3; }
+.dfr-row-actions a:hover { text-decoration: underline; }
+
+/* ── Name / Type display ───────────────────────────────────── */
+.dfr-name-display,
+.dfr-type-display {
+	font-size: 12px;
+	color: #646970;
+}
+.dfr-row.dfr-is-open .dfr-name-display,
+.dfr-row.dfr-is-open .dfr-type-display { color: rgba(255,255,255,0.8); }
+
+/* ── Toggle button ─────────────────────────────────────────── */
+.dfr-btn-toggle {
+	background: none;
+	border: none;
+	color: #646970;
+	cursor: pointer;
+	font-size: 14px;
+	padding: 4px;
+	width: 28px;
+	height: 28px;
+	line-height: 1;
+	border-radius: 3px;
+	transition: background 0.15s, color 0.15s;
+}
+.dfr-btn-toggle:hover { background: rgba(0,0,0,0.06); }
+.dfr-row.dfr-is-open .dfr-btn-toggle { color: #fff; }
+.dfr-row.dfr-is-open .dfr-btn-toggle:hover { background: rgba(255,255,255,0.2); }
+
+/* ── Settings Panel ────────────────────────────────────────── */
+.dfr-row-settings {
+	background: #f9f9f9;
+	border-top: 1px solid #e1e1e1;
+	border-bottom: 2px solid #2271b1;
+	display: none;
+}
+
+.dfr-settings-grid {
+	padding: 0;
+}
+
+.dfr-setting {
+	display: flex;
+	align-items: flex-start;
+	border-top: 1px solid #f0f0f1;
+}
+.dfr-setting:first-child { border-top: none; }
+
+.dfr-setting .dfr-setting-label {
+	width: 200px;
+	min-width: 200px;
+	padding: 14px 16px;
+	background: #f0f0f1;
+	border-right: 1px solid #e1e1e1;
+	flex-shrink: 0;
+}
+.dfr-setting .dfr-setting-label label {
+	font-weight: 600;
+	color: #1d2327;
+	display: block;
+	margin-bottom: 4px;
+}
+.dfr-setting .dfr-setting-label .description {
+	color: #646970;
+	font-size: 12px;
+	margin: 0;
+}
+.dfr-setting .dfr-setting-input {
+	flex: 1;
+	padding: 14px 16px;
+	background: #fff;
+}
+.dfr-setting .dfr-setting-input input[type="text"],
+.dfr-setting .dfr-setting-input select {
+	width: 100%;
+	max-width: 480px;
+}
+
+/* ── Settings bottom bar (Close button) ────────────────────── */
+.dfr-settings-bar {
+	padding: 8px 16px;
+	background: #f0f0f1;
+	border-top: 1px solid #e1e1e1;
+	text-align: right;
+}
+
+/* ── No-fields notice ──────────────────────────────────────── */
+.dfr-no-fields {
+	padding: 30px;
+	text-align: center;
+	color: #646970;
+	background: #f9f9f9;
+}
+.dfr-no-fields p { margin: 0; font-size: 14px; }
+
+/* ── Footer (Add Field button area) ────────────────────────── */
+.dfr-footer {
+	padding: 12px;
+	background: #f9f9f9;
+	border-top: 1px solid #c3c4c7;
+}
+
+/* ── Sortable placeholder ───────────────────────────────────── */
+.ui-sortable-placeholder {
+	background: #f0f7ff !important;
+	border: 2px dashed #2271b1 !important;
+	visibility: visible !important;
+	min-height: 48px;
+}
+
+/* ── Location Rules ────────────────────────────────────────── */
+.dfr-location-wrap {
+	padding: 12px;
+}
+.dfr-rule-row {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-top: 10px;
+	flex-wrap: wrap;
+}
+.dfr-rule-if   { font-style: italic; color: #646970; }
+.dfr-rule-param,
+.dfr-rule-op   { font-weight: 600; }
+.dfr-rule-value { min-width: 160px; }

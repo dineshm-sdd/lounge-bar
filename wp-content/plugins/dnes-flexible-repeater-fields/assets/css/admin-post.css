@@ -1,0 +1,165 @@
+/* ============================================================
+   DNes Flexible Repeater Fields – Post Edit Screen Styles
+   ============================================================ */
+
+.dfr-post-fields {
+	margin: -6px -12px -12px;
+}
+
+/* Individual field wrapper */
+.dfr-field {
+	display: flex;
+	align-items: flex-start;
+	border-top: 1px solid #f0f0f1;
+	padding: 0;
+}
+.dfr-field:first-child { border-top: none; }
+
+.dfr-field-label {
+	width: 200px;
+	min-width: 200px;
+	padding: 14px 12px;
+	background: #f0f0f1;
+	border-right: 1px solid #e1e1e1;
+}
+.dfr-field-label label {
+	font-weight: 600;
+	color: #1d2327;
+	display: block;
+}
+
+.dfr-field-input {
+	flex: 1;
+	padding: 10px 12px;
+}
+.dfr-field-input input[type="text"],
+.dfr-field-input input[type="number"],
+.dfr-field-input input[type="email"],
+.dfr-field-input input[type="url"],
+.dfr-field-input input[type="password"],
+.dfr-field-input textarea,
+.dfr-field-input select {
+	width: 100%;
+	max-width: 600px;
+}
+
+/* ── Repeater ──────────────────────────────────────────────── */
+.acf-repeater {
+	width: 100%;
+}
+
+.acf-repeater table.acf-table {
+	width: 100%;
+	border-collapse: collapse;
+	border: 1px solid #c3c4c7;
+	background: #fff;
+}
+
+/* Head */
+.acf-repeater .acf-table thead th {
+	background: #f0f0f1;
+	border-bottom: 1px solid #c3c4c7;
+	border-right: 1px solid #e1e1e1;
+	padding: 9px 10px;
+	font-weight: 600;
+	text-align: left;
+	color: #1d2327;
+}
+.acf-repeater .acf-table thead th:last-child { border-right: none; }
+
+/* Body cells */
+.acf-repeater .acf-table tbody td {
+	padding: 8px 10px;
+	border-bottom: 1px solid #f0f0f1;
+	border-right: 1px solid #f0f0f1;
+	vertical-align: top;
+	background: #fff;
+}
+.acf-repeater .acf-table tbody tr:last-child td { border-bottom: none; }
+.acf-repeater .acf-table tbody td:last-child { border-right: none; }
+
+/* Hover */
+.acf-repeater .acf-table tbody tr:hover td { background: #fcfcfc; }
+
+/* Handle col – order */
+.acf-row-handle.order {
+	width: 30px !important;
+	text-align: center;
+	background: #f9f9f9 !important;
+	border-right: 1px solid #e1e1e1 !important;
+	cursor: ns-resize;
+}
+.acf-row-handle.order span {
+	display: inline-block;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 50%;
+	width: 20px;
+	height: 20px;
+	line-height: 18px;
+	font-size: 11px;
+	color: #646970;
+	box-shadow: 0 1px 2px rgba(0,0,0,.07);
+}
+.acf-repeater .acf-table tbody tr:hover .acf-row-handle.order span {
+	background: #2271b1;
+	color: #fff;
+	border-color: #2271b1;
+}
+
+/* Handle col – remove */
+.acf-row-handle.remove {
+	width: 30px !important;
+	text-align: center;
+	background: #f9f9f9 !important;
+	border-left: 1px solid #e1e1e1 !important;
+}
+
+/* Minus icon */
+.acf-icon.-minus {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	background: #d63638;
+	color: #fff;
+	text-decoration: none;
+	opacity: 0;
+	font-size: 16px;
+	font-weight: bold;
+	line-height: 1;
+	transition: opacity .15s;
+}
+.acf-icon.-minus::before { content: "−"; }
+.acf-repeater .acf-table tbody tr:hover .acf-icon.-minus { opacity: 1; }
+
+/* Empty row */
+.acf-empty-row td {
+	padding: 18px !important;
+	text-align: center;
+	color: #646970;
+	font-style: italic;
+}
+
+/* Inputs inside repeater */
+.acf-repeater .acf-table input[type="text"],
+.acf-repeater .acf-table input[type="number"],
+.acf-repeater .acf-table input[type="email"],
+.acf-repeater .acf-table textarea,
+.acf-repeater .acf-table select {
+	width: 100%;
+}
+
+/* Footer Add Row button */
+.acf-repeater .acf-actions {
+	margin-top: 8px;
+}
+
+/* Sortable placeholder */
+.acf-repeater .ui-sortable-placeholder {
+	background: #f0f7ff !important;
+	border: 1px dashed #2271b1 !important;
+	visibility: visible !important;
+}
